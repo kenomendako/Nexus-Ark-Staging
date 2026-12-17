@@ -1,0 +1,8 @@
+{
+    "version": "0.6.0.1",
+    "release_date": "2026-12-17",
+    "min_python_version": "3.12.16",
+    "github_repo": "kenomendako/Nexus-Ark-Staging",
+    "lite_cloud_new_setup_release_channel": "limited_beta",
+    "knowledge_version": "1.0.0"
+}
