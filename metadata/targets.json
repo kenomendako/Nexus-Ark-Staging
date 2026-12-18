@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "eb0c396d6f011da52a28cd5366f90b087f6afc1c758c7e493201c8ffc43a60d4",
-   "sig": "d2448473c3bec5819fee6a0b2729779773b80c4c7d10eb62fbee80e510533a93521ca1446d19d904aa982b75821b47a0cf1f1fcf02212ec7a3bf52fa12640201"
+   "sig": "c95af127cb314e1a488d0bc503ed4da8dff078648d5dc90a642164fa4d7951dc601104cb18b7468cf21e9efc54395faac899121cbd4a705ee75a40e0dc3fcc0b"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-12-17T14:45:52Z",
+  "expires": "2027-12-18T07:04:38Z",
   "spec_version": "1.0.31",
   "targets": {
    "Nexus-Ark-0.2.4.2.tar.gz": {
@@ -1442,8 +1442,34 @@
      "sha256": "569368b822470e3c8450f851a8ff14f0d1d36510e384eee0124c6db95a2ec269"
     },
     "length": 40194709
+   },
+   "Nexus-Ark-0.6.0.2.patch": {
+    "custom": {
+     "tufup": {
+      "tar_hash": "245d6842e02e885247de50f1f426c602a38667737333a0918dd6f5a257769291",
+      "tar_hash_algorithm": "sha256",
+      "tar_size": 58460160
+     },
+     "user": null
+    },
+    "hashes": {
+     "sha256": "62b6ca7fabe217fa2c54aced8ddd2dd5d3ecd282a3e2f8baf14dc48efda91f8e"
+    },
+    "length": 233847
+   },
+   "Nexus-Ark-0.6.0.2.tar.gz": {
+    "custom": {
+     "tufup": {
+      "required": false
+     },
+     "user": null
+    },
+    "hashes": {
+     "sha256": "c839989137c7b5deb05a3e324186a048fc955b173659959e9e67d5152a46e6ef"
+    },
+    "length": 39733916
    }
   },
-  "version": 168
+  "version": 169
  }
 }

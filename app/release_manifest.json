@@ -1,7 +1,7 @@
 {
   "components": {
     "app": {
-      "version": "0.6.0.1"
+      "version": "0.6.0.2"
     },
     "python_env": {
       "declared_min_python_version": "3.12.16",
@@ -37,8 +37,8 @@
     {
       "kind": "owned",
       "path": "RELEASE_NOTES.md",
-      "sha256": "7327f9a86a0c8d57c93d6cd4e77f251be72d039da2c1fe22034fb0c0480ffa2c",
-      "size": 49324
+      "sha256": "66f80ba1ba61c1f2d3f17fd30ee4f27cb2e62fafa46663b8b6e62766b97a46d5",
+      "size": 49421
     },
     {
       "kind": "owned",
@@ -1189,8 +1189,8 @@
     {
       "kind": "owned",
       "path": "assets/sample_persona/Olivie/knowledge/00_getting_started.md",
-      "sha256": "013e6fd14c223984ea3a79e70f0c64fe4c04c828cfddce0f594421bae3979db2",
-      "size": 19377
+      "sha256": "2ab1ed5792f7e0c3f1f54e176ee2c3ff5e5b74c5d191c68a0312b8d8ccc40cd0",
+      "size": 19452
     },
     {
       "kind": "owned",
@@ -1231,8 +1231,8 @@
     {
       "kind": "owned",
       "path": "assets/sample_persona/Olivie/knowledge/07_external_connections_lite.md",
-      "sha256": "7006b2eaa25aad462c68b21c623cdb3ffc5084480513f419841956a34f939c69",
-      "size": 122123
+      "sha256": "88f52471b346f258ae2555e99ff527c2443a7dbe5eeeadae76da5a9295058deb",
+      "size": 122243
     },
     {
       "kind": "owned",
@@ -1297,19 +1297,19 @@
     {
       "kind": "owned",
       "path": "assets/sample_persona/Olivie/rag_data/faiss_index_dynamic/index.faiss",
-      "sha256": "9e7601ae6db77122828aea4c8382060f493310451cc7a225369787f63d9f2b3f",
-      "size": 10739757
+      "sha256": "429a5e62f9e2bfe1ed6325079b91e9933efed37481deedf23df68a93f60ecae3",
+      "size": 10764333
     },
     {
       "kind": "owned",
       "path": "assets/sample_persona/Olivie/rag_data/faiss_index_dynamic/index.pkl",
-      "sha256": "edb6f0448b65db8e07d603e4ff9f0870d92e53a6884dc0b9e4b2deb717189dd3",
-      "size": 565260
+      "sha256": "e2f4119b19e80ba75694bedffd714218d8db3d67fcdc2400abeb4acaa6bc77e4",
+      "size": 565758
     },
     {
       "kind": "owned",
       "path": "assets/sample_persona/Olivie/rag_data/faiss_index_dynamic/model_info.json",
-      "sha256": "cd52515e8f8876c7b724917ffeb33c272af1856e771ad55f9894add79bd2883a",
+      "sha256": "d592a6a16bfddd8fafc9564f1f1547b70fe3c7040e0044cbd2d779644d774930",
       "size": 175
     },
     {
@@ -2059,8 +2059,8 @@
     {
       "kind": "owned",
       "path": "desktop_ui/apple-touch-icon.png",
-      "sha256": "771a2944f0fe8391d1a40740f2c66d9c5d14f05abf41b07578c61d37a002c107",
-      "size": 41945
+      "sha256": "f6d284aeb4eb3f31e88c345f04f1b75f0af23c4b72bb2bda1a6df4dea0ccdc8f",
+      "size": 18476
     },
     {
       "kind": "owned",
@@ -2305,8 +2305,8 @@
     {
       "kind": "owned",
       "path": "desktop_ui/favicon.png",
-      "sha256": "b62c70d3dc7ebbfe7f16a289f455b3350947dc98135fb5bdcef6169edbbcba5c",
-      "size": 4371
+      "sha256": "2138750d5da327dbe1fa67508388bce1adde0de982948b406d863caca5c41d96",
+      "size": 4024
     },
     {
       "kind": "owned",
@@ -2347,25 +2347,25 @@
     {
       "kind": "owned",
       "path": "desktop_ui/icon-192.png",
-      "sha256": "4a1d7f5638ae1f0003dfe53c94c15db388c76559ef9af30666f12aa2320d0f01",
-      "size": 47008
+      "sha256": "20880f789cdb38a772e0caf60d111d0d4ccc3dc83418afb35e64d038b4626c23",
+      "size": 19599
     },
     {
       "kind": "owned",
       "path": "desktop_ui/icon-512.png",
-      "sha256": "0e9443cb0b4b2f1ad943909c3c1f44484181cb23e16a6c8f538aa2e980f122f6",
-      "size": 287086
+      "sha256": "c77f1c251c1cc5b6e786af6d15327b584a1778877caceb8ec65fe9424f67fbb2",
+      "size": 56644
     },
     {
       "kind": "owned",
       "path": "desktop_ui/icon-maskable.png",
-      "sha256": "04b854275f0f32014d69f47e81dd395e010c60541f7826ef348286aedd2c0e2e",
-      "size": 242850
+      "sha256": "8001dbd886ab4db0d98e905d22de061366578a651a10dca38c4cec01332c5c5f",
+      "size": 43578
     },
     {
       "kind": "owned",
       "path": "desktop_ui/index.html",
-      "sha256": "267948e7027791a14d3b86025fc3480fd155b7d8432a926689bfea487fa8af91",
+      "sha256": "c89e385867c8af632553368733976c485bc16c29d8f513595975f31290047a0f",
       "size": 95898
     },
     {
@@ -2413,7 +2413,7 @@
     {
       "kind": "owned",
       "path": "desktop_ui/manifest.webmanifest",
-      "sha256": "9e603dd72a13a03ecac2783dfe02e84d72f59d8bb57a4a2f26ce7509f495e4b2",
+      "sha256": "1a95775930cb1aac1e3082f807b87815a67b37e4aee1d28a4ce93d715d1f91ab",
       "size": 471
     },
     {
@@ -2557,8 +2557,8 @@
     {
       "kind": "owned",
       "path": "desktop_ui/system_settings.js",
-      "sha256": "a3b877d66534c5edfd9f258d6cc4eebe30498cd75e033e1c41b053a0a7099739",
-      "size": 11434
+      "sha256": "bdc95290840b6f50a130b562a7eccf6ea4411ac42c3fd7b2663c514afaebdbc8",
+      "size": 11879
     },
     {
       "kind": "owned",
@@ -2605,8 +2605,8 @@
     {
       "kind": "owned",
       "path": "docs/user_guide/00_getting_started.md",
-      "sha256": "013e6fd14c223984ea3a79e70f0c64fe4c04c828cfddce0f594421bae3979db2",
-      "size": 19377
+      "sha256": "2ab1ed5792f7e0c3f1f54e176ee2c3ff5e5b74c5d191c68a0312b8d8ccc40cd0",
+      "size": 19452
     },
     {
       "kind": "owned",
@@ -2647,8 +2647,8 @@
     {
       "kind": "owned",
       "path": "docs/user_guide/07_external_connections_lite.md",
-      "sha256": "7006b2eaa25aad462c68b21c623cdb3ffc5084480513f419841956a34f939c69",
-      "size": 122123
+      "sha256": "88f52471b346f258ae2555e99ff527c2443a7dbe5eeeadae76da5a9295058deb",
+      "size": 122243
     },
     {
       "kind": "owned",
@@ -3481,8 +3481,8 @@
     {
       "kind": "owned",
       "path": "site/guide/00_getting_started.html",
-      "sha256": "93226f5176170d8d7981eeaeb08a08107326dabf8078dfcd887ff48fb829cdef",
-      "size": 23232
+      "sha256": "d384fd2a5bd2572a47b51a5947396897cb52b0b46ae56621a12d8d6aff2127be",
+      "size": 23307
     },
     {
       "kind": "owned",
@@ -3523,8 +3523,8 @@
     {
       "kind": "owned",
       "path": "site/guide/07_external_connections_lite.html",
-      "sha256": "640273edbd18f0ccce863638fbbbccd5ce780e756b92c4f5d96488089966031c",
-      "size": 128207
+      "sha256": "9fbae4a4a746b1eda48e7ac2f51682ed9c54032c475b253b131341534e27e906",
+      "size": 128327
     },
     {
       "kind": "owned",
@@ -4165,7 +4165,7 @@
     {
       "kind": "owned",
       "path": "version.json",
-      "sha256": "5fc5bd48ee966d31b28224d8b11f6b5ad555b23bbc385bcf6594eef9c69b0c12",
+      "sha256": "1af713f8242c322b91e2ddd7ed559dffba54b604e9b5b6cc18aeb98c2d0c699c",
       "size": 245
     },
     {
@@ -4210,7 +4210,7 @@
     "digest": "e7f1b2b5cd9b527c3f84313912ff08578b92f649019fa7cb208a7d1fe6c44ed3",
     "schema_version": 1
   },
-  "release_version": "0.6.0.1",
+  "release_version": "0.6.0.2",
   "required_entries": [
     "assets/sample_persona/Olivie/knowledge/07a_lite_cloud_setup.md",
     "cloud/lite-relay/README.md",
@@ -4267,5 +4267,5 @@
     "cpu": "x86_64",
     "platform": "windows"
   },
-  "total_bytes": 57424061
+  "total_bytes": 56969323
 }

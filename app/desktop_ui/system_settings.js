@@ -23,6 +23,7 @@ export class SystemSettings {
       <button type="button" class="text-button settings-category-back">← 設定の分類へ戻る</button>
       <header class="settings-detail-header"><h2>データ・システム</h2></header>
       <p id="system-status" role="status"></p>
+      <button type="button" id="system-reload" class="primary-button" hidden>画面を再読み込み</button>
       <button type="button" id="system-retry-status" class="secondary-button" hidden>起動状態をもう一度確認</button>
       <section class="settings-card">
         <h3>本体のアップデート</h3>
@@ -59,6 +60,8 @@ export class SystemSettings {
     this.applyButton = find('apply');
     this.restartButton = find('restart');
     this.statusLine = find('status');
+    this.reloadButton = find('reload');
+    this.reloadButton.onclick = () => location.reload();
     this.retryStatus = find('retry-status');
     this.receipt = this.readReceipt();
     root.querySelector('.settings-category-back').onclick = onBack;
@@ -143,7 +146,10 @@ export class SystemSettings {
         this.offer = null;
         this.giveUp = false;
         if (pending.action === 'restart') this.statusLine.textContent = `本体が再起動しました。現在 v${status.current_version}`;
-        else if (status.current_version === pending.target_version) this.statusLine.textContent = `アップデートが完了しました。現在 v${status.current_version}`;
+        else if (status.current_version === pending.target_version) {
+          this.statusLine.textContent = `v${status.current_version} に更新しました。新しい画面を反映するためページを再読み込みしてください。`;
+          this.reloadButton.hidden = false;
+        }
         else this.statusLine.textContent = `更新先 v${pending.target_version} での起動を確認できませんでした。現在 v${status.current_version}`;
         this.onReconnect();
       } else if (pending) {
@@ -185,6 +191,7 @@ export class SystemSettings {
     this.working = true;
     this.offer = null;
     this.statusLine.textContent = '更新を確認中…';
+    this.reloadButton.hidden = true;
     this.render();
     try {
       const token = this.api.token;
@@ -213,6 +220,7 @@ export class SystemSettings {
     this.saveReceipt({...request, since:Date.now()});
     this.giveUp = false;
     this.statusLine.textContent = phrases[action === 'update' ? 'downloading' : 'starting_restart'];
+    this.reloadButton.hidden = true;
     this.offer = null;
     this.render();
     try {
@@ -234,6 +242,7 @@ export class SystemSettings {
     this.snapshot = null;
     this.offer = null;
     this.version.textContent = '未確認';
+    this.reloadButton.hidden = true;
     this.setNotes(this.currentNotes, '');
     clearTimeout(this.timer);
     this.render();
